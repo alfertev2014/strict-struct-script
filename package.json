@@ -1,0 +1,46 @@
+{
+  "name": "strict-struct-script",
+  "version": "0.0.1",
+  "description": "ESLint configs to get stricter subset of TypeScript",
+  "keywords": [
+    "eslint",
+    "eslint-config",
+    "typescript",
+    "strict"
+  ],
+  "homepage": "https://github.com/alfertev2014/strict-struct-script#readme",
+  "bugs": {
+    "url": "https://github.com/alfertev2014/strict-struct-script/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alfertev2014/strict-struct-script.git"
+  },
+  "license": "ISC",
+  "author": "alfertev2014",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc -p tsconfig.lib.json",
+    "lint": "eslint ."
+  },
+  "peerDependencies": {
+    "eslint": "^9.39.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.50.1"
+  }
+}
